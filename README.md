@@ -1,5 +1,3 @@
 # لعبة المطحن
 
-العب هنا: https://ehabgamaleldinali-ai.github.io/mill-game/
-
-افتح اللينك من الموبايل أو الكمبيوتر، ومن القايمة دوس «📲 نزّلها كتطبيق».
+اللعبة اتنقلت: https://el-mat7an.github.io/
