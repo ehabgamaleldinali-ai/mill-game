@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>لعبة المطحن</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="theme-color" content="#e8b04a" />
+    <meta name="description" content="لعبة كوميدي مصرية: الحاج ووليد ضد محمود عرفة حرامي الدقيق" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="المطحن" />
+    <style>html,body{touch-action:none;background:#efe9df;height:100%;margin:0;overflow:hidden}#game{justify-content:center;align-items:center;width:100vw;height:100vh;display:flex}#rotate{z-index:10;color:#3a3128;text-align:center;background:#efe9df;justify-content:center;align-items:center;padding:24px;font-family:Cairo,system-ui,sans-serif;font-size:28px;font-weight:700;display:none;position:fixed;inset:0}#rotate.show{display:flex}#loading{z-index:9;color:#3a3128;text-align:center;background:#efe9df;justify-content:center;align-items:center;padding:24px;font-family:Cairo,system-ui,sans-serif;font-size:28px;font-weight:700;transition:opacity .35s;display:flex;position:fixed;inset:0}#loading.done{opacity:0;pointer-events:none}#install{top:max(10px, env(safe-area-inset-top));right:max(10px, env(safe-area-inset-right));z-index:8;color:#3a3128;cursor:pointer;background:#e8b04a;border:0;border-radius:999px;padding:8px 16px;font-family:Cairo,system-ui,sans-serif;font-size:16px;font-weight:700;display:none;position:fixed;box-shadow:0 2px 8px #0003}#install.show:not(.away){display:block}#install-sheet{z-index:11;background:#0007;justify-content:center;align-items:center;font-family:Cairo,system-ui,sans-serif;display:none;position:fixed;inset:0}#install-sheet.show{display:flex}#install-sheet .card{color:#3a3128;text-align:center;background:#efe9df;border-radius:16px;max-width:420px;margin:16px;padding:20px 22px;font-size:18px;font-weight:700;line-height:1.7}#install-sheet img{border-radius:16px;width:72px;height:72px}#install-sheet button{font:inherit;cursor:pointer;border:0;border-radius:999px;margin:10px 6px 0;padding:8px 18px;font-size:16px}#install-ok{color:#3a3128;background:#e8b04a}#install-later{color:#7a6a58;background:0 0}</style>
+    <script type="module" crossorigin src="./assets/index-C5_ckOFf.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CFMH2B5B.css">
+  </head>
+  <body>
+    <div id="game"></div>
+    <div id="rotate">لفّ الموبايل بالعرض 🔄</div>
+    <div id="loading">بيحمّل…</div>
+    <button id="install" type="button">📲 نزّلها كتطبيق</button>
+    <div id="install-sheet">
+      <div class="card">
+        <img src="./icons/icon-192.png" alt="" />
+        <div id="install-text"></div>
+        <button id="install-ok" type="button">تمام</button>
+        <button id="install-later" type="button">مش دلوقتي</button>
+      </div>
+    </div>
+  </body>
+</html>
